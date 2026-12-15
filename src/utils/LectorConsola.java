@@ -41,7 +41,19 @@ public class LectorConsola {
 
 
 
+    public static boolean pedirSiNo(Scanner teclado, String mensaje) {
+        String respuesta;
 
+        do {
+            respuesta = pedirTexto(teclado, mensaje).trim().toLowerCase();
+
+            if (!"s".equals(respuesta) && !"n".equals(respuesta)) {
+                System.out.println(Colores.ROJO + "Opcion no válida, responde s o n" + Colores.RESET);
+            }
+        } while (!"s".equals(respuesta) && !"n".equals(respuesta));
+
+        return "s".equals(respuesta);
+    }
 
     //---------
     //Programaremos un pedirFecha sencillo, mas adelante vveremos ejercicios con las fechas
