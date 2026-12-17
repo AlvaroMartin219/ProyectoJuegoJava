@@ -80,10 +80,14 @@ java -cp bin JuegoFutbol
 
 El proyecto contiene dos carpetas, bin y src.:
 
-├── src/    → Código fuente (JuegoFutbol.java)
-
-├── bin/    → Archivos compilados (se generan automáticamente)
-
-└── README.md
+ProyectoJuegoFutbol/
+├── src/
+│   ├── JuegoFutbol.java
+│   └── utils/
+│       ├── Colores.java
+│       └── LectorConsola.java
+├── bin/                → Archivos compilados (se generan automáticamente)
+├── README.md
+└── .gitignore
 
 ### ¡Gracias por probar mi juego! Cualquier sugerencia es bienvenida.
