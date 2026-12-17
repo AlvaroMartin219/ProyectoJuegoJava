@@ -8,64 +8,63 @@
 
 import java.util.Random;
 import java.util.Scanner;
-
 import utils.Colores;
 import utils.LectorConsola;
 
 public class JuegoFutbol {
 
-    static Scanner teclado = new Scanner(System.in);
+    public static Scanner teclado = new Scanner(System.in);
 
-    // ---------------------------------------------------------------
     // CONSTANTES DEL JUEGO
-    // ---------------------------------------------------------------
-    static final String[] POSICIONES = {"izquierda", "derecha", "centro"};
+    
+    
+    public static final String[] POSICIONES = {"izquierda", "derecha", "centro"};
 
     // Dinero recaudado
-    static final int PREMIO_GOL = 100;
-    static final int BONUS_PERFECTO = 500;
-    static final int PENALIZACION_FALLO = 50;
+    public static final int PREMIO_GOL = 100;
+    public static final int BONUS_PERFECTO = 500;
+    public static final int PENALIZACION_FALLO = 50;
 
     // Tienda
-    static final int COSTE_POCION_ENERGIA = 100;
-    static final int COSTE_POCION_TIRO = 100;
+    public static final int COSTE_POCION_ENERGIA = 100;
+    public static final int COSTE_POCION_TIRO = 100;
 
     // Energía y tanda
-    static final int ENERGIA_MAX = 100;
-    static final int COSTE_ENERGIA = 10;
-    static final int RECUPERACION_DESCANSO = 10;
-    static final int TIROS = 5;
+    public static final int ENERGIA_MAX = 100;
+    public static final int COSTE_ENERGIA = 10;
+    public static final int RECUPERACION_DESCANSO = 10;
+    public static final int TIROS = 5;
 
-    // ---------------------------------------------------------------
+    
     // DATOS DE LA PARTIDA (los comparten todos los métodos)
-    // ---------------------------------------------------------------
+    // MALA PRÁCTICA PORQUE ESTAN COMO VARIABLES GLOBALES
 
-    static int partidasJugadas;
+    public static int partidasJugadas;
 
     // Dinero
-    static int dineroTotal;
-    static int dineroRonda;
+    public static int dineroTotal;
+    public static int dineroRonda;
 
     // Energía y pociones
-    static int energia;
-    static int pocionTiro;
-    static int pocionEnergia;
+    public static int energia;
+    public static int pocionTiro;
+    public static int pocionEnergia;
 
     // Estadísticas de la ronda
-    static int goles;
-    static int paradas;
-    static int tiroIzquierda;
-    static int tiroDerecha;
-    static int tiroCentro;
-    static int totalTirosRonda;
+    public static int goles;
+    public static int paradas;
+    public static int tiroIzquierda;
+    public static int tiroDerecha;
+    public static int tiroCentro;
+    public static int totalTirosRonda;
 
     // Estadísticas de todas las partidas
-    static int totalTirosGlobal;
-    static int totalGolesGlobal;
-    static int totalTirosIzquierda;
-    static int totalTirosCentro;
-    static int totalTirosDerecha;
-    static int totalParadas;
+    public static int totalTirosGlobal;
+    public static int totalGolesGlobal;
+    public static int totalTirosIzquierda;
+    public static int totalTirosCentro;
+    public static int totalTirosDerecha;
+    public static int totalParadas;
 
 
 
