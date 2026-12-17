@@ -1,0 +1,18 @@
+6999ff4 | 2026-11-03 | AlvaroMartin219 | Initial commit
+595639b | 2026-11-03 | AlvaroMartin219 | Add files via upload
+cc9ce09 | 2026-11-03 | AlvaroMartin219 | Delete README.md
+3405478 | 2026-11-05 | AlvaroMartin219 | Add files via upload
+a2071a0 | 2026-11-05 | AlvaroMartin219 | Add files via upload
+9fb7392 | 2026-11-05 | AlvaroMartin219 | Add files via upload
+314bdb5 | 2026-11-06 | AlvaroMartin219 | Delete MemoriaTécnica-PenaltyFootball-AlvaroMartinLosa.pdf
+15f7bc0 | 2026-11-06 | AlvaroMartin219 | Delete ProyectoJuegoFutbol/src/JuegoFutbol.class
+4fd67af | 2026-11-06 | AlvaroMartin219 | Add files via upload
+510ec1e | 2026-11-13 | AlvaroMartin219 | Update README.md
+7fdefc7 | 2026-11-13 | AlvaroMartin219 | Actualizo proyecto, elimino compilados y añado .gitignore
+72d53d5 | 2026-11-13 | AlvaroMartin219 | Añadida carpeta docs con la memoria del proyecto en PDF
+ed52356 | 2026-11-13 | AlvaroMartin219 | Mejora del README
+fb2d994 | 2026-12-15 | AlvaroMartin219 | Crea la estructura de paquetes: src/JuegoFutbol.java y src/utils. Tambien añadidos en la carpeta utils LectorConsola.java y Colores.java
+0de380a | 2026-12-15 | AlvaroMartin219 | Implementa la modularizacion en todo el codigo JuegoFutbol.java, tambien sustituye BufferedReader por LectorConsola
+f912f4c | 2026-12-17 | Alvaro Martin Losa | Comentario "Mala Practica Variables Globales"
+a27b375 | 2026-12-17 | Alvaro Martin Losa | Modificamos el README
+69ae451 | 2026-12-17 | Alvaro Martin Losa | Modifico .gitignore
