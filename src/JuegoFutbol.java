@@ -156,23 +156,23 @@ public class JuegoFutbol {
         totalTirosRonda = 0;
     }
 
+
+        // DESPUÉS (corregido)
     public static String pedirDireccion() {
-        boolean posicionValida;
         String direccionNormalizada;
+        boolean valida;
 
         do {
-                
-                String direccionJugador = LectorConsola.pedirTexto(teclado, "Elige la posicion donde quieres tirar el penalti: ");
-                direccionNormalizada = direccionJugador.toLowerCase().trim();
+            String direccion = LectorConsola.pedirTexto(teclado, "Elige la posicion donde quieres tirar el penalti: ");
+            direccionNormalizada = direccion.toLowerCase().trim();
+            valida = esPosicionValida(direccionNormalizada);
 
-                
-                posicionValida = esPosicionValida(direccionNormalizada);
+            if (!valida) {
+                System.out.println(Colores.ROJO + "Posicion incorrecta, vuelve a intentarlo" + Colores.RESET);
+            }
+        } while (!valida);
 
-                if (!posicionValida){
-                    System.out.println(Colores.ROJO + "\nPosicion incorrecta, vuelve a intentarlo\n" + Colores.RESET);
-                }
-                return direccionNormalizada;
-            } while (!posicionValida);
+        return direccionNormalizada; 
     }
     
 
